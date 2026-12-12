@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Security
+
+- Updated `serde_json` and `url` to patched versions to resolve known vulnerabilities.
+
 ### Added
 
 - Added Python language selection for `.py`, `.pyi`, and `.pyw` files and spacing in safe comments
